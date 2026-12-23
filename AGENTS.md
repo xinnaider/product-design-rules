@@ -1,7 +1,7 @@
-# Product design rules
+# Product design rules (fork de referência isolada)
 
-This repository contains a reusable product design skill. When asked to install it, follow the installation in README.md and verify that SKILL.md, the rules, reference library, avoid images and kits are available together in the receiving agent's skill directory. Do not edit unrelated user instructions or install into unauthorized accounts.
+Este repositório é um fork isolado de referência (`xinnaider/product-design-rules`) sem auto-update.
 
-When designing, redesigning, or implementing a product UI, use the skill in SKILL.md and follow the complete PRODUCT-DESIGN-RULES.md.
-
-For users who opt into automatic updates, follow the daily update policy in SKILL.md before reading the design rules. Preserve the installed branch and unrelated configuration.
+- **Não instale** em diretórios globais/locais de agentes (`.claude/skills`, `.gemini`, `.codex`, `~/.agents` etc.) e **não execute** `scripts/sync-codex.sh`.
+- **Não faça** verificações, fetches ou pulls automáticos de atualização.
+- Quando solicitado em uma revisão de UI, leia `SKILL.md`, `PRODUCT-DESIGN-RULES.md` e (na Destravoo) `DESTRAVOO-RECONCILIACAO.md`, mantendo o `DESIGN.md` e `docs/design/` do projeto sempre com precedência.
